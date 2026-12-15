@@ -1,0 +1,115 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4439614360720044520
+  },
+  "m_Name": "MovieBundleBuildData",
+  "totalbyte": 6439424,
+  "movieBundleDatas": [
+    {
+      "index": 0,
+      "usmFileName": "ab_gacha_445_mv2-001.usm.bytes"
+    },
+    {
+      "index": 1,
+      "usmFileName": "ab_gacha_445_mv2-002.usm.bytes"
+    },
+    {
+      "index": 2,
+      "usmFileName": "ab_gacha_445_mv2-003.usm.bytes"
+    },
+    {
+      "index": 3,
+      "usmFileName": "ab_gacha_445_mv2-004.usm.bytes"
+    },
+    {
+      "index": 4,
+      "usmFileName": "ab_gacha_445_mv2-005.usm.bytes"
+    },
+    {
+      "index": 5,
+      "usmFileName": "ab_gacha_445_mv2-006.usm.bytes"
+    },
+    {
+      "index": 6,
+      "usmFileName": "ab_gacha_445_mv2-007.usm.bytes"
+    },
+    {
+      "index": 7,
+      "usmFileName": "ab_gacha_445_mv2-008.usm.bytes"
+    },
+    {
+      "index": 8,
+      "usmFileName": "ab_gacha_445_mv2-009.usm.bytes"
+    },
+    {
+      "index": 9,
+      "usmFileName": "ab_gacha_445_mv2-010.usm.bytes"
+    },
+    {
+      "index": 10,
+      "usmFileName": "ab_gacha_445_mv2-011.usm.bytes"
+    },
+    {
+      "index": 11,
+      "usmFileName": "ab_gacha_445_mv2-012.usm.bytes"
+    },
+    {
+      "index": 12,
+      "usmFileName": "ab_gacha_445_mv2-013.usm.bytes"
+    },
+    {
+      "index": 13,
+      "usmFileName": "ab_gacha_445_mv2-014.usm.bytes"
+    },
+    {
+      "index": 14,
+      "usmFileName": "ab_gacha_445_mv2-015.usm.bytes"
+    },
+    {
+      "index": 15,
+      "usmFileName": "ab_gacha_445_mv2-016.usm.bytes"
+    },
+    {
+      "index": 16,
+      "usmFileName": "ab_gacha_445_mv2-017.usm.bytes"
+    },
+    {
+      "index": 17,
+      "usmFileName": "ab_gacha_445_mv2-018.usm.bytes"
+    },
+    {
+      "index": 18,
+      "usmFileName": "ab_gacha_445_mv2-019.usm.bytes"
+    },
+    {
+      "index": 19,
+      "usmFileName": "ab_gacha_445_mv2-020.usm.bytes"
+    },
+    {
+      "index": 20,
+      "usmFileName": "ab_gacha_445_mv2-021.usm.bytes"
+    },
+    {
+      "index": 21,
+      "usmFileName": "ab_gacha_445_mv2-022.usm.bytes"
+    },
+    {
+      "index": 22,
+      "usmFileName": "ab_gacha_445_mv2-023.usm.bytes"
+    },
+    {
+      "index": 23,
+      "usmFileName": "ab_gacha_445_mv2-024.usm.bytes"
+    },
+    {
+      "index": 24,
+      "usmFileName": "ab_gacha_445_mv2-025.usm.bytes"
+    }
+  ]
+}
